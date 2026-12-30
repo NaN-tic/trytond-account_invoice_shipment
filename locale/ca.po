@@ -25,3 +25,31 @@ msgstr "Número albarà origen"
 msgctxt "field:account.invoice,shipments_origin_return:"
 msgid "Shipment Returns"
 msgstr "Albarans de devolució"
+
+msgctxt "field:account.invoice,shipment_origin_address:"
+msgid "Origin Shipment Address"
+msgstr "Adreça de l'albarà d'origen"
+
+msgctxt "field:account.invoice,shipment_origin_addresses:"
+msgid "Origin Shipment Addresses"
+msgstr "Adreces dels albarans d'origen"
+
+msgctxt "field:account.invoice.line,shipment_addresses_name:"
+msgid "Shipment Addresses"
+msgstr "Adreces d'enviament"
+
+msgctxt "field:account.invoice.line,shipments_origin:"
+msgid "Shipments"
+msgstr "Albarans"
+
+msgctxt "field:account.invoice.line,shipments_origin_effective_date:"
+msgid "Origin Shipment Effective Date"
+msgstr "Data efectiva de l'albarà d'origen"
+
+msgctxt "field:account.invoice.line,shipments_origin_number:"
+msgid "Origin Shipment Number"
+msgstr "Número de l’albarà d’origen"
+
+msgctxt "field:account.invoice.line,shipments_origin_return:"
+msgid "Shipment Returns"
+msgstr "Albarans de devolució"
